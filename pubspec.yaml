@@ -1,0 +1,38 @@
+name: vilai
+description: VILAI - Farmer Market Price Intelligence
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.0
+  flutter_local_notifications: ^17.0.0
+
+  # ✅ UPDATED (fix for your error)
+  speech_to_text: ^7.0.1  
+
+  flutter_tts: ^3.8.5
+  permission_handler: ^11.0.1
+  fl_chart: ^0.65.0
+  firebase_core: ^4.5.0
+  firebase_auth: ^6.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/farmer_hero.png
+    - assets/app_logo.png
+    - assets/register.png
