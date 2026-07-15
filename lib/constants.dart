@@ -3,10 +3,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
 import 'package:flutter/material.dart';
 const String kGroqApiKey    = ' ';
-const String kGovApiKey     = '579b464db66ec23bdd000001b5c0c06887384644688a4292918fbbaf';
-const String kWeatherApiKey = '9f7477f780f9935366de3f939302b52a';
+const String kGovApiKey     = ' ';
+const String kWeatherApiKey = ' ';
 
-const String kGroqModel    = 'llama-3.3-70b-versatile';
+const String kGroqModel    = ' ';
 const String kSystemPrompt =
     'You are ONLY a farmer assistant for Indian farmers. '
     'Answer ONLY about crop prices, mandi rates, farming, seeds, fertilizers, '
